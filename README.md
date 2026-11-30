@@ -6,7 +6,7 @@
 
 ## General Libraries
 
-* [Point Cloud Library (PCL)](https://github.com/PointCloudLibrary/pcl) ⭐ 11,236 | 🐛 598 | 🌐 C++ | 📅 2026-11-14
+* [Point Cloud Library (PCL)](https://github.com/PointCloudLibrary/pcl) ⭐ 11,236 | 🐛 600 | 🌐 C++ | 📅 2026-11-14
   ![cpp]
   ![star](https://img.shields.io/github/stars/PointCloudLibrary/pcl?style=flat)
   : A standalone, large scale, open project for 2D/3D image and point cloud processing.
@@ -25,16 +25,16 @@
   ![python]
   ![star](https://img.shields.io/github/stars/mikedh/trimesh?style=flat)
   : [documentation](https://trimesh.org/)
-* [Embree](https://github.com/embree/embree) ⭐ 2,783 | 🐛 79 | 🌐 C++ | 📅 2026-11-26
+* [Embree](https://github.com/embree/embree) ⭐ 2,784 | 🐛 79 | 🌐 C++ | 📅 2026-11-26
   ![cpp]
   ![star](https://img.shields.io/github/stars/embree/embree?style=flat)
   : a ray tracing library with GP modules including geometry objects, ray/point queries, collision detection, BVH, etc.
   * python bindings in Open3D and others.
-* [Geogram](https://github.com/BrunoLevy/geogram) ⭐ 2,589 | 🐛 64 | 🌐 C++ | 📅 2026-11-26
+* [Geogram](https://github.com/BrunoLevy/geogram) ⭐ 2,589 | 🐛 64 | 🌐 C++ | 📅 2026-11-29
   ![cpp]
   ![star](https://img.shields.io/github/stars/BrunoLevy/geogram?style=flat)
   : contains the main results in GP from the former ALICE Inria project.
-* [Manifold](https://github.com/elalish/manifold) ⭐ 2,451 | 🐛 37 | 🌐 C++ | 📅 2026-11-28
+* [Manifold](https://github.com/elalish/manifold) ⭐ 2,454 | 🐛 40 | 🌐 C++ | 📅 2026-11-29
   ![cpp]
   ![star](https://img.shields.io/github/stars/elalish/manifold?style=flat)
   : a geometry library dedicated to creating and operating on manifold triangle meshes.
@@ -44,7 +44,7 @@
   : A rapid prototyping platform for geometry processing research.
   * [Issue with Windows](https://github.com/PyMesh/PyMesh/issues/103) ⭐ 2,052 | 🐛 251 | 🌐 C++ | 📅 2024-08-08
   * This is not [PyMesh](https://github.com/taxpon/pymesh) ⭐ 48 | 🐛 4 | 🌐 Python | 📅 2016-10-18
-* [Easy3D](https://github.com/LiangliangNan/Easy3D/) ⭐ 1,667 | 🐛 1 | 🌐 C++ | 📅 2026-11-28
+* [Easy3D](https://github.com/LiangliangNan/Easy3D/) ⭐ 1,668 | 🐛 1 | 🌐 C++ | 📅 2026-11-29
   ![cpp]
   ![star](https://img.shields.io/github/stars/LiangliangNan/Easy3D?style=flat)
   : A lightweight and easy-to-use 3D mesh processing library.
@@ -73,7 +73,7 @@
   ![cpp]
   ![star](https://img.shields.io/github/stars/nmwsharp/geometry-central?style=flat)
   : [doc](http://geometry-central.net/)
-* [VCGLib](https://github.com/cnr-isti-vclab/vcglib) ⭐ 1,299 | 🐛 83 | 🌐 C++ | 📅 2026-11-28
+* [VCGLib](https://github.com/cnr-isti-vclab/vcglib) ⭐ 1,299 | 🐛 83 | 🌐 C++ | 📅 2026-11-29
   ![cpp]
   ![star](https://img.shields.io/github/stars/cnr-isti-vclab/vcglib?style=flat)
   : used by MeshLab.
@@ -85,7 +85,7 @@
   ![cpp]
   ![star](https://img.shields.io/github/stars/hhoppe/Mesh-processing-library?style=flat)
   : libraries and programs demonstrating mesh processing research published in ACM SIGGRAPH (1992-1998)
-* [MeshLib](https://github.com/MeshInspector/MeshLib) ⭐ 848 | 🐛 40 | 🌐 C++ | 📅 2026-11-28
+* [MeshLib](https://github.com/MeshInspector/MeshLib) ⭐ 848 | 🐛 40 | 🌐 C++ | 📅 2026-11-30
   ![cpp]
   ![star](https://img.shields.io/github/stars/MeshInspector/MeshLib?style=flat)
   : A C++ library for mesh processing and analysis by MeshInspector.
@@ -105,7 +105,7 @@
   ![python]
   ![star](https://img.shields.io/github/stars/nmwsharp/potpourri3d?style=flat)
   : mainly bindings to C++ tools from [geometry-central](https://github.com/nmwsharp/geometry-central) ⭐ 1,347 | 🐛 105 | 🌐 C++ | 📅 2026-11-25.
-* [Boost.Geometry](https://github.com/boostorg/geometry) ⭐ 520 | 🐛 164 | 🌐 C++ | 📅 2026-11-26
+* [Boost.Geometry](https://github.com/boostorg/geometry) ⭐ 520 | 🐛 161 | 🌐 C++ | 📅 2026-11-29
   ![cpp]
   ![star](https://img.shields.io/github/stars/boostorg/geometry?style=flat)
   : convex hull, intersection (clipping), within (point in polygon), distance, envelope (bounding box), simplify, transform, and much more. supports high precision arithmetic numbers, such as ttmath. [doc](boost.org/libs/geometry)
@@ -246,8 +246,8 @@
 <details>
 <summary>more</summary>
 
-* <https://github.com/embree/embree> ⭐ 2,783 | 🐛 79 | 🌐 C++ | 📅 2026-11-26
-* <https://github.com/moderngl/moderngl> ⭐ 2,351 | 🐛 2 | 🌐 C | 📅 2026-11-28
+* <https://github.com/embree/embree> ⭐ 2,784 | 🐛 79 | 🌐 C++ | 📅 2026-11-26
+* <https://github.com/moderngl/moderngl> ⭐ 2,352 | 🐛 2 | 🌐 C | 📅 2026-11-29
 * <https://github.com/mmatl/pyrender> ⭐ 1,475 | 🐛 192 | 🌐 Python | 📅 2025-02-07
 * <https://github.com/enthought/mayavi> ⭐ 1,416 | 🐛 455 | 🌐 Python | 📅 2026-11-23
 * <https://github.com/cg3hci/py3DViewer> ⭐ 35 | 🐛 0 | 🌐 Python | 📅 2023-02-23
@@ -260,7 +260,7 @@
 
 ## Mesh Generation
 
-* [Qhull](https://github.com/qhull/qhull) ⭐ 830 | 🐛 31 | 🌐 C | 📅 2025-09-07
+* [Qhull](https://github.com/qhull/qhull) ⭐ 831 | 🐛 31 | 🌐 C | 📅 2025-09-07
   ![cpp]
   ![star](https://img.shields.io/github/stars/qhull/qhull?style=flat)
   : Convex hull, Delaunay triangulation, Voronoi diagrams, Halfspace intersection
@@ -272,7 +272,7 @@
   ![cpp]
   ![star](https://img.shields.io/github/stars/NGSolve/netgen?style=flat)
   : an automatic 3d tetrahedral mesh generator.
-* [jigsaw](https://github.com/dengwirda/jigsaw) ⭐ 182 | 🐛 8 | 🌐 C++ | 📅 2026-11-28
+* [jigsaw](https://github.com/dengwirda/jigsaw) ⭐ 182 | 🐛 6 | 🌐 C++ | 📅 2026-11-30
   ![cpp]
   ![star](https://img.shields.io/github/stars/dengwirda/jigsaw?style=flat)
   [![python]](https://github.com/dengwirda/jigsaw-python) ⭐ 53 | 🐛 0 | 🌐 Python | 📅 2026-11-17
@@ -301,7 +301,7 @@
   : 3D computations of the Voronoi tessellation.
 * [WildMeshing](https://github.com/wildmeshing)
   : A collection of tools for robust mesh generation.
-  * [fTetWild](https://github.com/wildmeshing/fTetWild) ⭐ 616 | 🐛 39 | 🌐 C++ | 📅 2026-09-23
+  * [fTetWild](https://github.com/wildmeshing/fTetWild) ⭐ 616 | 🐛 40 | 🌐 C++ | 📅 2026-09-23
     ![cpp]
     ![star](https://img.shields.io/github/stars/wildmeshing/fTetWild?style=flat)
     Fast Tetrahedral Meshing in the Wild
@@ -313,7 +313,7 @@
 
 ## Boolean Operations
 
-* Geogram: tetrahedralize the meshes and compute the boolean operations between all tetrahedra. [code](https://github.com/BrunoLevy/geogram/blob/5adf8c1eb6155f254da247b079862d24d0027b0e/src/lib/geogram/mesh/mesh_intersection.cpp#L806) ⭐ 2,589 | 🐛 64 | 🌐 C++ | 📅 2026-11-26.
+* Geogram: tetrahedralize the meshes and compute the boolean operations between all tetrahedra. [code](https://github.com/BrunoLevy/geogram/blob/5adf8c1eb6155f254da247b079862d24d0027b0e/src/lib/geogram/mesh/mesh_intersection.cpp#L806) ⭐ 2,589 | 🐛 64 | 🌐 C++ | 📅 2026-11-29.
 * [mcut](https://github.com/cutdigital/mcut/) ⭐ 504 | 🐛 11 | 🌐 C++ | 📅 2025-09-04
   ![star](https://img.shields.io/github/stars/cutdigital/mcut?style=flat)
 * [Cork](https://github.com/gilbo/cork) ⭐ 446 | 🐛 43 | 🌐 C | 📅 2020-07-28
@@ -332,7 +332,7 @@
   * [Clipper2](https://github.com/AngusJohnson/Clipper2) ⚠️ Archived
     ![star](https://img.shields.io/github/stars/AngusJohnson/Clipper2?style=flat)
     : a major update.
-  * [pyclipper](https://github.com/fonttools/pyclipper) ⭐ 262 | 🐛 24 | 🌐 C++ | 📅 2025-12-01
+  * [pyclipper](https://github.com/fonttools/pyclipper) ⭐ 262 | 🐛 25 | 🌐 C++ | 📅 2025-12-01
     ![python]
     ![star](https://img.shields.io/github/stars/fonttools/pyclipper?style=flat)
 * MeshLab
@@ -369,7 +369,7 @@ Survey paper: [Crane et al., 2020](https://arxiv.org/pdf/2007.10430.pdf)
 
 ## Others
 
-* [Instant Meshes](https://github.com/wjakob/instant-meshes) ⭐ 6,316 | 🐛 99 | 🌐 C++ | 📅 2022-01-03
+* [Instant Meshes](https://github.com/wjakob/instant-meshes) ⭐ 6,318 | 🐛 99 | 🌐 C++ | 📅 2022-01-03
   ![cpp]
   ![star](https://img.shields.io/github/stars/wjakob/instant-meshes?style=flat)
   : Interactive field-aligned mesh generator
@@ -423,7 +423,7 @@ Survey paper: [Crane et al., 2020](https://arxiv.org/pdf/2007.10430.pdf)
 * <https://github.com/ericjang/awesome-graphics> ⭐ 1,123 | 🐛 3 | 📅 2020-02-29
 * <https://github.com/luisnts/awesome-computer-graphics> ⭐ 1,053 | 🐛 2 | 📅 2021-07-17
 * <https://github.com/waitin2010/awesome-computer-graphics> ⭐ 576 | 🐛 6 | 📅 2023-09-25
-* <https://github.com/jslee02/awesome-graphics-libraries> ⭐ 551 | 🐛 3 | 🌐 Python | 📅 2026-11-26
+* <https://github.com/jslee02/awesome-graphics-libraries> ⭐ 551 | 🐛 4 | 🌐 Python | 📅 2026-11-26
 * <https://github.com/tensorush/Awesome-3D-Programming>
 * <https://web.engr.oregonstate.edu/~zhange/hotlist.html>
 
@@ -445,4 +445,4 @@ Survey paper: [Crane et al., 2020](https://arxiv.org/pdf/2007.10430.pdf)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
